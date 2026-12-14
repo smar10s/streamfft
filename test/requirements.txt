@@ -1,0 +1,3 @@
+cocotb==2.1.0
+find_libpython==0.5.1
+numpy==1.26.0
